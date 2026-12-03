@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T02:47:35+00:00",
+ "updated_at": "2026-12-03T07:35:49+00:00",
  "currency": "SAR",
  "demo": false,
  "categories": {
@@ -12,5 +12,54 @@
   "case": "الكيسات",
   "cooler": "التبريد"
  },
- "products": []
+ "products": [
+  {
+   "name": "Samsung 990 Pro 2TB NVMe",
+   "category": "storage",
+   "image": "img/samsung-990-pro-2tb-nvme.jpg",
+   "offers": [
+    {
+     "store": "أمازون السعودية",
+     "url": "https://www.amazon.sa/-/en/SAMSUNG-Internal-Expansion-MZ-V9P2T0B-AM/dp/B0BHJJ9Y77",
+     "price": 1972.09,
+     "title": "SAMSUNG 990 PRO SSD 2TB PCIe 4.0 M.2 Internal Solid State Drive, Fastest Speed for Gaming, Heat Control, Direct Storage and Memory Expansion for Video Editing, Heavy Graphics, MZ-V9P2T0B/AM",
+     "in_stock": true
+    }
+   ],
+   "best": {
+    "store": "أمازون السعودية",
+    "url": "https://www.amazon.sa/-/en/SAMSUNG-Internal-Expansion-MZ-V9P2T0B-AM/dp/B0BHJJ9Y77",
+    "price": 1972.09,
+    "title": "SAMSUNG 990 PRO SSD 2TB PCIe 4.0 M.2 Internal Solid State Drive, Fastest Speed for Gaming, Heat Control, Direct Storage and Memory Expansion for Video Editing, Heavy Graphics, MZ-V9P2T0B/AM",
+    "in_stock": true
+   },
+   "previous_best": 1998.57,
+   "history": [
+    {
+     "t": "2026-10-28T18:10:21+00:00",
+     "price": 1740.54
+    },
+    {
+     "t": "2026-10-29T22:48:31+00:00",
+     "price": 1740.54
+    },
+    {
+     "t": "2026-11-04T19:49:53+00:00",
+     "price": 1998.57
+    },
+    {
+     "t": "2026-11-05T20:00:50+00:00",
+     "price": 1998.57
+    },
+    {
+     "t": "2026-11-06T19:28:14+00:00",
+     "price": 1998.57
+    },
+    {
+     "t": "2026-12-03T07:35:49+00:00",
+     "price": 1972.09
+    }
+   ]
+  }
+ ]
 }

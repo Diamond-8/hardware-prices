@@ -22,7 +22,7 @@
   },
   "https://infiniarc.com/en/shop/100-100001084wof-amd-ryzen-7-9800x3d-ryzen-7-9000-series-zen-5-8-core-5-2-ghz-socket-am5-120w-amd-radeon-graphics-desktop-processor-100-100001084wof-7303": {
    "store": "إنفني أرك",
-   "last_error": "Timeout"
+   "last_error": "HTTP 404"
   },
   "https://www.amazon.sa/-/en/AMD-7800X3D-4-2GHz-Processor-Socket/dp/B0CTD76W9C": {
    "store": "أمازون السعودية",
@@ -106,7 +106,7 @@
   },
   "https://www.amazon.sa/-/en/7600X-Desktop-Processor-DDR5-5200-Compatible/dp/B0F9F8N37Z": {
    "store": "أمازون السعودية",
-   "last_error": "صفحة تحقق من الروبوت"
+   "last_error": "HTTP 404"
   },
   "https://www.amazon.sa/-/en/AMD-9600X-Processor-Threads-Graphics/dp/B0D6NN6TM7": {
    "store": "أمازون السعودية",
@@ -2022,6 +2022,16 @@
    "price": 1999.0,
    "seen_at": "2026-11-19T20:43:01+00:00",
    "oos_since": null
+  },
+  "https://www.amazon.sa/-/en/SAMSUNG-Internal-Expansion-MZ-V9P2T0B-AM/dp/B0BHJJ9Y77": {
+   "store": "أمازون السعودية",
+   "checked_at": "2026-12-03T07:35:49+00:00",
+   "title": "SAMSUNG 990 PRO SSD 2TB PCIe 4.0 M.2 Internal Solid State Drive, Fastest Speed for Gaming, Heat Control, Direct Storage and Memory Expansion for Video Editing, Heavy Graphics, MZ-V9P2T0B/AM",
+   "image": "https://m.media-amazon.com/images/I/71OWtcxKgvL._AC_SL1500_.jpg",
+   "status": "available",
+   "price": 1972.09,
+   "seen_at": "2026-12-03T07:35:49+00:00",
+   "oos_since": null
   }
  },
  "products": {
@@ -3359,9 +3369,13 @@
     {
      "t": "2026-11-06T19:28:14+00:00",
      "price": 1998.57
+    },
+    {
+     "t": "2026-12-03T07:35:49+00:00",
+     "price": 1972.09
     }
    ],
-   "previous_best": 1740.54
+   "previous_best": 1998.57
   },
   "Samsung 990 Pro 2TB NVMe (Heatsink)": {
    "image": "img/samsung-990-pro-2tb-nvme-heatsink.jpg",
