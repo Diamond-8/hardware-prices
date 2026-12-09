@@ -2032,6 +2032,16 @@
    "price": 1972.09,
    "seen_at": "2026-12-03T07:35:49+00:00",
    "oos_since": null
+  },
+  "https://www.amazon.sa/-/en/MSI-MAG-A850GL-PCIE5-Warranty/dp/B0C7LJFVZN": {
+   "store": "أمازون السعودية",
+   "checked_at": "2026-12-09T11:34:11+00:00",
+   "title": "MSI MAG A850GL PCIE5 Power Supply Unit, 850W, 80 Plus Gold, Fully Modular, ATX 3.0, PCIe 5.0 GPU Support, Black Flat Cables, 7 Year Warranty",
+   "image": "https://m.media-amazon.com/images/I/71rivSOwqnL._AC_SL1280_.jpg",
+   "status": "available",
+   "price": 762.9,
+   "seen_at": "2026-12-09T11:34:11+00:00",
+   "oos_since": null
   }
  },
  "products": {
@@ -3643,8 +3653,13 @@
     {
      "t": "2026-10-29T22:48:31+00:00",
      "price": 621.3
+    },
+    {
+     "t": "2026-12-09T11:34:11+00:00",
+     "price": 762.9
     }
-   ]
+   ],
+   "previous_best": 621.3
   },
   "Cooler Master MWE Gold 850 V2 850W": {
    "image": "img/cooler-master-mwe-gold-850-v2-850w.jpg",
