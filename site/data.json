@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:12:34+00:00",
+ "updated_at": "2026-12-10T22:55:48+00:00",
  "currency": "SAR",
  "demo": false,
  "categories": {
@@ -46,6 +46,38 @@
     {
      "t": "2026-12-09T11:34:11+00:00",
      "price": 762.9
+    },
+    {
+     "t": "2026-12-10T22:55:48+00:00",
+     "price": 762.9
+    }
+   ]
+  },
+  {
+   "name": "Arctic Liquid Freezer III 360",
+   "category": "cooler",
+   "image": "img/arctic-liquid-freezer-iii-360.jpg",
+   "offers": [
+    {
+     "store": "أمازون السعودية",
+     "url": "https://www.amazon.sa/-/en/ARCTIC-Freezer-Processor-Compatible-Efficient/dp/B09VH1T1C2",
+     "price": 821.79,
+     "title": "ARCTIC Liquid Freezer III 360 Water Cooled PC, All-in-One Water Cooler for AIO Processor, Compatible Intel LGA1851/1700 and AMD AM5/4, Efficient PWM Control Pump - Black",
+     "in_stock": true
+    }
+   ],
+   "best": {
+    "store": "أمازون السعودية",
+    "url": "https://www.amazon.sa/-/en/ARCTIC-Freezer-Processor-Compatible-Efficient/dp/B09VH1T1C2",
+    "price": 821.79,
+    "title": "ARCTIC Liquid Freezer III 360 Water Cooled PC, All-in-One Water Cooler for AIO Processor, Compatible Intel LGA1851/1700 and AMD AM5/4, Efficient PWM Control Pump - Black",
+    "in_stock": true
+   },
+   "previous_best": null,
+   "history": [
+    {
+     "t": "2026-12-10T22:55:48+00:00",
+     "price": 821.79
     }
    ]
   }
