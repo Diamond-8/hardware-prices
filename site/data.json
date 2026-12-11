@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:55:48+00:00",
+ "updated_at": "2026-12-11T15:15:52+00:00",
  "currency": "SAR",
  "demo": false,
  "categories": {
@@ -13,46 +13,6 @@
   "cooler": "التبريد"
  },
  "products": [
-  {
-   "name": "MSI MAG A850GL PCIE5 850W Gold",
-   "category": "psu",
-   "image": "img/msi-mag-a850gl-pcie5-850w-gold.jpg",
-   "offers": [
-    {
-     "store": "أمازون السعودية",
-     "url": "https://www.amazon.sa/-/en/MSI-MAG-A850GL-PCIE5-Warranty/dp/B0C7LJFVZN",
-     "price": 762.9,
-     "title": "MSI MAG A850GL PCIE5 Power Supply Unit, 850W, 80 Plus Gold, Fully Modular, ATX 3.0, PCIe 5.0 GPU Support, Black Flat Cables, 7 Year Warranty",
-     "in_stock": true
-    }
-   ],
-   "best": {
-    "store": "أمازون السعودية",
-    "url": "https://www.amazon.sa/-/en/MSI-MAG-A850GL-PCIE5-Warranty/dp/B0C7LJFVZN",
-    "price": 762.9,
-    "title": "MSI MAG A850GL PCIE5 Power Supply Unit, 850W, 80 Plus Gold, Fully Modular, ATX 3.0, PCIe 5.0 GPU Support, Black Flat Cables, 7 Year Warranty",
-    "in_stock": true
-   },
-   "previous_best": 621.3,
-   "history": [
-    {
-     "t": "2026-10-28T18:10:21+00:00",
-     "price": 621.3
-    },
-    {
-     "t": "2026-10-29T22:48:31+00:00",
-     "price": 621.3
-    },
-    {
-     "t": "2026-12-09T11:34:11+00:00",
-     "price": 762.9
-    },
-    {
-     "t": "2026-12-10T22:55:48+00:00",
-     "price": 762.9
-    }
-   ]
-  },
   {
    "name": "Arctic Liquid Freezer III 360",
    "category": "cooler",
